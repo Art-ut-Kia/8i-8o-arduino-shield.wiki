@@ -7,7 +7,22 @@ The board was designed with Cadsoft Eagle. This is a two-layer PCB. The outlines
 
 ![PCB Eagle Design](https://github.com/Art-ut-Kia/8i-8o-arduino-shield/blob/master/Hardware%20%28Eagle%29/8i-8o_arduino_shield.png)
 
-The shield is fitted with a power DC-supply jack that is to be connected to a wall main adapter (12V) to feed the lamps. The lamp driver is an [ULN2803](http://www.ti.com/lit/ds/symlink/uln2803a.pdf) that may sink up to 500mA per channel. The switches are diodes-or-wired with Arduino outputs so that a lamp directly lights when the relevant switch is pressed, without need to control it from the computer. 
+The shield is fitted with a power DC-supply jack that is to be connected to a wall main adapter (12V) to feed the lamps.
+
+The lamp driver is an [ULN2803](http://www.ti.com/lit/ds/symlink/uln2803a.pdf) that may sink up to 500mA per channel.
+
+The switches are diodes-or-wired with Arduino outputs so that a lamp directly lights when the relevant switch is pressed, without need to control it from the computer.
+
+The switches and lamps are to be connected to the shield via a ribbon cable.
 
 First prototypes were ordered to Osh-Park:
 ![](https://github.com/Art-ut-Kia/8i-8o-arduino-shield/blob/master/Hardware%20%28Eagle%29/ArduinoShield_8i8o.JPG)
+
+## Software
+
+Two arduino sketches are proposed:
+- An ASCII version. The lampes 1..8 are lighted by sending an uppercase character ('A' to 'H'). 
+  The relevant commands to estinguish the lamps are the corresponding lowercase characters ('a' to 'h').
+- A binary version. A single character transmitted to arduino commands simultaneously the 8 lamps (1 bit
+  per lamp). Symetrically, a single character (1 bit per switch) is transmitted by the arduino each time a
+  switch is pressed or released.
