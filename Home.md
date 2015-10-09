@@ -15,7 +15,7 @@ The switches are diodes-or-wired with Arduino outputs so that a lamp directly li
 
 The switches and lamps are to be connected to the shield via a ribbon cable.
 
-First prototypes were ordered to Osh-Park:
+First prototypes were ordered from Osh-Park:
 ![](https://github.com/Art-ut-Kia/8i-8o-arduino-shield/blob/master/Hardware%20%28Eagle%29/ArduinoShield_8i8o.JPG)
 
 ## Software
@@ -24,7 +24,7 @@ Two arduino sketches are proposed:
 - An ASCII version. The lampes 1..8 are lighted by sending an uppercase character ('A' to 'H'). 
   The relevant commands to estinguish the lamps are the corresponding lowercase characters ('a' to 'h').
   On reception of the '?' character, the arduino send a string of 8 ascii characters made of '1' and '0'
-  characters (e.g. "00000010" if switch #2 only is pressed)
+  characters and terminated by a carraige return (e.g. "00000010\n" if switch #2 only is pressed)
 - A binary version. A single character transmitted to arduino commands simultaneously the 8 lamps (1 bit
   per lamp). Symetrically, a single character (1 bit per switch) is transmitted by the arduino each time a
   switch is pressed or released.
