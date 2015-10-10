@@ -1,19 +1,19 @@
-# **Welcome to the 8i-8o-arduino-shield wiki!**
+# ** The 8-input 8-output arduino shield **
 
-This is an Arduino Uno shield intended to acquire 8 switches (for instance push-buttons) and to drive 8 lamps.
+This is an Arduino Uno shield intended to acquire 8 switches (for instance push-buttons) and to drive 8 lamps (LEDs or relays or whatever).
 
 ## Hardware description
-The board was designed with Cadsoft Eagle. This is a two-layer PCB. The outlines are exactly the same than the Arduino Uno itself:
+The board is designed with Cadsoft Eagle. This is a two-layer PCB. The outlines are the same than the Arduino Uno itself:
 
 ![PCB Eagle Design](https://github.com/Art-ut-Kia/8i-8o-arduino-shield/blob/master/Hardware%20%28Eagle%29/8i-8o_arduino_shield.png)
 
 The shield is fitted with a power DC-supply jack that is to be connected to a wall main adapter (12V) to feed the lamps.
 
-The lamp driver is an [ULN2803](http://www.ti.com/lit/ds/symlink/uln2803a.pdf) that may sink up to 500mA per channel.
+The lamp driver is an [ULN2803](http://www.ti.com/lit/ds/symlink/uln2803a.pdf) that may sink up to 500mA per channel. This chip also provides overvoltage clamping to the power supply, hence allowing inductive loads as relays.
 
-The switches are diodes-or-wired with Arduino outputs so that a lamp directly lights when the relevant switch is pressed, without need to control it from the computer.
+The switches are diodes-or-wired with Arduino outputs so that a lamp is directly turned on when the relevant switch is pressed, without need to control it from the computer.
 
-The switches and lamps are to be connected to the shield via a ribbon cable.
+The switches and lamps is connected to the shield via a ribbon cable. This permits an easy disconnection of the arduino/shield from the target application.
 
 First prototypes were ordered from Osh-Park:
 ![](https://github.com/Art-ut-Kia/8i-8o-arduino-shield/blob/master/Hardware%20%28Eagle%29/ArduinoShield_8i8o.JPG)
