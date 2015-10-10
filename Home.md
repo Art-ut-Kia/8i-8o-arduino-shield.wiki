@@ -29,8 +29,8 @@ Two arduino sketches are proposed:
   On reception of the '?' character, the arduino sends an 8-char string made of 1's and 0's and terminated by
   a carriage return (e.g. "00000010\n" if only switch #2 is pressed)
 
-- A binary version designed for transmission efficiency. A single character transmitted to arduino commands
-  simultaneously the 8 lamps (1 bit per lamp). Symetrically, a single character (1 bit per switch) is
-  transmitted by the arduino each time a switch is pressed or released. With this version,it can be observed
-  that a burst of char's is sent at each switch closure or opening. Some debouncing is required either at PC
-  SW level (alternatively it may be done at arduino sketch level).
+- A binary version was also designed that favour transmission efficiency. A single character is transmitted to
+  arduino to control simultaneously the 8 lamps (1 bit per lamp). Symetrically, a single character (1 bit per
+  switch) is transmitted by the arduino each time a switch is pressed or released. With this version, the
+  switches scanning is so fast that a burst of char's can be observed at each switch closure or opening. Some
+  debouncing is required either at PC SW level (alternatively it may be done at arduino sketch level).
