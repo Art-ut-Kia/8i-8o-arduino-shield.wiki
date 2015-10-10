@@ -21,10 +21,16 @@ First prototypes were ordered from Osh-Park:
 ## Software
 
 Two arduino sketches are proposed:
-- An ASCII version. The lampes 1..8 are lighted by sending an uppercase character ('A' to 'H'). 
+
+- An ASCII version that permits some tests directly with Windows Hyperterminal. No need to write any SW at PC
+  side to begin the tests of the target application. The lampes 1..8 are turned on by sending an uppercase
+  character ('A' to 'H'). 
   The relevant commands to estinguish the lamps are the corresponding lowercase characters ('a' to 'h').
-  On reception of the '?' character, the arduino send a string of 8 ascii characters made of '1' and '0'
-  characters and terminated by a carraige return (e.g. "00000010\n" if switch #2 only is pressed)
-- A binary version. A single character transmitted to arduino commands simultaneously the 8 lamps (1 bit
-  per lamp). Symetrically, a single character (1 bit per switch) is transmitted by the arduino each time a
-  switch is pressed or released.
+  On reception of the '?' character, the arduino sends an 8-char string made of 1's and 0's and terminated by
+  a carriage return (e.g. "00000010\n" if only switch #2 is pressed)
+
+- A binary version designed for transmission efficiency. A single character transmitted to arduino commands
+  simultaneously the 8 lamps (1 bit per lamp). Symetrically, a single character (1 bit per switch) is
+  transmitted by the arduino each time a switch is pressed or released. With this version,it can be observed
+  that a burst of char's is sent at each switch closure or opening. Some debouncing is required either at PC
+  SW level (alternatively it may be done at arduino sketch level).
