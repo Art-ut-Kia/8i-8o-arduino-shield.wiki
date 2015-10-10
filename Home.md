@@ -7,7 +7,7 @@ The board is designed with Cadsoft Eagle. This is a two-layer PCB. The outlines 
 
 ![PCB Eagle Design](https://github.com/Art-ut-Kia/8i-8o-arduino-shield/blob/master/Hardware%20%28Eagle%29/8i-8o_arduino_shield.png)
 
-The shield is fitted with a power DC-supply jack that is to be connected to a wall main adapter (12V) to feed the lamps.
+The shield is fitted with a DC power supply jack that is to be connected to a wall main adapter (12V) to feed the lamps.
 
 The lamp driver is an [ULN2803](http://www.ti.com/lit/ds/symlink/uln2803a.pdf) that may sink up to 500mA per channel. This chip also provides overvoltage clamping to the power supply, hence allowing inductive loads as relays.
 
