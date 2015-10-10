@@ -13,7 +13,7 @@ The lamp driver is an [ULN2803](http://www.ti.com/lit/ds/symlink/uln2803a.pdf) t
 
 The switches are diodes-or-wired with Arduino outputs so that a lamp is directly turned on when the relevant switch is pressed, without need to control it from the computer.
 
-The switches and lamps is connected to the shield via a ribbon cable. This permits an easy disconnection of the arduino/shield from the target application.
+The switches and lamps are connected to the shield via a ribbon cable. This permits an easy disconnection of the arduino+shield from the target application.
 
 First prototypes were ordered from Osh-Park:
 ![](https://github.com/Art-ut-Kia/8i-8o-arduino-shield/blob/master/Hardware%20%28Eagle%29/ArduinoShield_8i8o.JPG)
