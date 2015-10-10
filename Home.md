@@ -22,7 +22,7 @@ First prototypes were ordered from Osh-Park:
 
 Two arduino sketches are proposed:
 
-- An ASCII version that permits some tests directly with Windows Hyperterminal. No need to write any SW at PC
+- An ASCII version permits some tests directly with Windows Hyperterminal. No need to write any SW at PC
   side to begin the tests of the target application. The lampes 1..8 are turned on by sending an uppercase
   character ('A' to 'H'). 
   The relevant commands to estinguish the lamps are the corresponding lowercase characters ('a' to 'h').
