@@ -15,7 +15,7 @@ The switches are diodes-or-wired with Arduino outputs so that a lamp is directly
 
 The switches and lamps are connected to the shield via a ribbon cable. This permits an easy disconnection of the arduino+shield from the target application.
 
-First prototypes were ordered from Osh-Park:
+First prototypes were ordered from [Osh-Park](https://oshpark.com/shared_projects/p7HPvaKb) :
 ![](https://github.com/Art-ut-Kia/8i-8o-arduino-shield/blob/master/Hardware%20%28Eagle%29/ArduinoShield_8i8o.JPG)
 
 ## Software
